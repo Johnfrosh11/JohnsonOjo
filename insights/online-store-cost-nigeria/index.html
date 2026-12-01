@@ -171,14 +171,6 @@ footer{border-top:1px solid var(--line);padding:28px 24px 40px;text-align:center
   </div>
 </article>
 <footer>© 2026 SmilesPay Solutions Ltd · RC 8493726 · <a href="/">smilespaysolutions.com</a></footer>
-<script>
-(function(){
-  const i = document.getElementById("amt"), N = n => "₦" + Math.round(n).toLocaleString("en-NG");
-  function calc(){ const a = Math.max(0, +i.value || 0); let f = a * 0.015 + (a < 2500 ? 0 : 100); f = Math.min(f, 2000);
-    document.getElementById("fee").textContent = N(f); document.getElementById("net").textContent = N(a - f);
-    document.getElementById("pct").textContent = a ? (f / a * 100).toFixed(1) + "%" : "—"; }
-  i.addEventListener("input", calc); calc();
-})();
-</script>
+<script src="fee-calculator.js"></script>
 </body>
 </html>

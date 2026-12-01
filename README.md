@@ -4,7 +4,7 @@ Single-file portfolio site, ready for GitHub Pages.
 
 ## 1. Personalise it (5 minutes)
 
-Open `index.html` and edit the block at the top marked **EDIT EVERYTHING ABOUT YOU HERE**:
+Open `assets/js/site-content.js` and edit the block marked **EDIT EVERYTHING ABOUT YOU HERE**:
 
 - `linkedin` — your full LinkedIn URL
 - `github` — your full GitHub URL
@@ -44,3 +44,11 @@ Live at **https://smilespaysolutions.com** (custom domain set via the `CNAME` fi
 Want the shorter address `https://johnfrosh11.github.io`? Rename this repo to `Johnfrosh11.github.io` (Settings → General → Repository name).
 
 Want a custom domain like `johnsonojo.dev`? Buy it, then add it under Settings → Pages → Custom domain and follow GitHub's DNS instructions.
+
+
+## Security headers
+
+Security headers (HSTS, Content-Security-Policy, X-Frame-Options and others) are set in the `_headers` file.
+GitHub Pages ignores that file; it takes effect when the site is hosted on Netlify or Cloudflare Pages.
+All JavaScript lives in separate `.js` files so the Content-Security-Policy can block inline scripts.
+Do not add `<script>` blocks with code inside the HTML: put code in a `.js` file instead.
