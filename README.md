@@ -49,6 +49,6 @@ Want a custom domain like `johnsonojo.dev`? Buy it, then add it under Settings â
 ## Security headers
 
 Security headers (HSTS, Content-Security-Policy, X-Frame-Options and others) are set in the `_headers` file.
-GitHub Pages ignores that file; it takes effect when the site is hosted on Netlify or Cloudflare Pages.
+GitHub Pages ignores that file. On Vercel the same headers are set in `vercel.json`; on Netlify or Cloudflare Pages, `_headers` is used. Keep the two files in step.
 All JavaScript lives in separate `.js` files so the Content-Security-Policy can block inline scripts.
 Do not add `<script>` blocks with code inside the HTML: put code in a `.js` file instead.
