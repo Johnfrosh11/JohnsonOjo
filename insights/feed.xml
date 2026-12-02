@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SmilesPay Insights</title>
+    <link>https://smilespaysolutions.com/#insights</link>
+    <atom:link href="https://smilespaysolutions.com/insights/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Straight answers for business owners on websites, online stores, payments and AI, from SmilesPay Solutions.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 02 Dec 2026 07:00:00 +0100</lastBuildDate>
+    <item>
+      <title>How much does an online store cost in Nigeria in 2026?</title>
+      <link>https://smilespaysolutions.com/insights/online-store-cost-nigeria/</link>
+      <guid isPermaLink="true">https://smilespaysolutions.com/insights/online-store-cost-nigeria/</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Build costs by store size, the running costs most quotes leave out, payment gateway fees, and how to avoid paying twice.</description>
+    </item>
+  </channel>
+</rss>

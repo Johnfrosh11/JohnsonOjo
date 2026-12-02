@@ -7,7 +7,7 @@ const PROFILE = {
   name: "Johnson Ojo Oluwaseyi",
   short: "Johnson Ojo",
   role: "Senior Backend Engineer",
-  photo: "assets/johnson-ojo-blue.jpg",            // put your photo in an "assets" folder with this name
+  photo: "assets/johnson-ojo-blue.webp",           // your photo (WebP loads fastest; a .jpg also works)
   email: "Johnsonojooluwaseyi@gmail.com",
   whatsapp: "2347065877068",              // international format, no +
   linkedin: "https://www.linkedin.com/in/johnsonojoleadbackendengineer",

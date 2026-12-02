@@ -15,7 +15,7 @@
   };
 
   /* profile */
-  document.title = `${P.short} — ${P.role}`;
+  
   
   $("#copy").textContent = `© ${new Date().getFullYear()} ${P.company || "SmilesPay Solutions"}${P.rc ? ` · RC ${P.rc}` : ""} · Registered with the Corporate Affairs Commission, Nigeria`;
   if (P.rc){

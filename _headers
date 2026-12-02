@@ -7,3 +7,6 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), usb=(), payment=(self "https://checkout.paystack.com")
   Cross-Origin-Opener-Policy: same-origin-allow-popups
   Access-Control-Allow-Origin: https://smilespaysolutions.com
+
+/assets/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
